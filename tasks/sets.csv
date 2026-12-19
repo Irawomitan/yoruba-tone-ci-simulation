@@ -1,0 +1,45 @@
+set_id,task,type,members,member_texts,n_options,used_in_human_practice,contrast
+TS01,tone,sentence,S14|S20,Ọkọ rẹ̀ ti dé.|Ọkọ̀ rẹ̀ ti dé.,2,False,
+TS02,tone,sentence,S17|S19,Ìlù náà dára.|Ìlú náà dára.,2,False,
+TS03,tone,sentence,S01|S22,Ọrọ̀ rẹ̀ pọ̀.|Ọ̀rọ̀ rẹ̀ pọ̀.,2,False,
+TS04,tone,sentence,S05|S09,Ẹ̀kọ́ náà dára.|Ẹ̀kọ náà dára.,2,False,
+TS05,tone,sentence,S13|S15,Owó rẹ̀ pọ̀.|Òwò rẹ̀ pọ̀.,2,False,
+TS06,tone,sentence,S16|S23,Mo rí àgbá náà.|Mo rí àgbà náà.,2,False,
+TS07,tone,sentence,S11|S21,Mo ra ìgbá kan.|Mo ra igbá kan.,2,False,
+TS08,tone,sentence,S04|S06|S12,Mo rí ọkọ náà.|Mo rí ọkọ́ náà.|Mo rí ọkọ̀ náà.,3,False,
+TS09,tone,sentence,S02|S18,Mo rí ọwọ̀ rẹ̀.|Mo rí ọwọ́ rẹ̀.,2,False,
+TS10,tone,sentence,S08|S10,Apá rẹ̀ tóbi.|Àpá rẹ̀ tóbi.,2,False,
+TS11,tone,sentence,S03|S07,Àwọ̀ rẹ̀ dára.|Awọ rẹ̀ dára.,2,False,
+TW01,tone,word,W17|W25|W43,a wá|a wà|àwa,3,False,
+TW02,tone,word,W19|W23|W42,kọ̀|kọ́|kọ,3,False,
+TW03,tone,word,W21|W33|W46,sọ̀|sọ|sọ́,3,False,
+TW04,tone,word,W12|W22|W48,bà|ba|bá,3,False,
+TW05,tone,word,W05|W29|W41,ọkọ́|ọkọ̀|ọkọ,3,False,
+TW06,tone,word,W10|W14|W30|W37,ìgbà|ìgbá|igbá|igba,4,False,
+TW07,tone,word,W03|W09|W15,ọwọ́|ọwọ̀|ọ̀wọ̀,3,False,
+TW08,tone,word,W36|W45,ọ̀rọ̀|ọrọ̀,2,False,
+TW09,tone,word,W06|W39,ọrùn|ọ̀run,2,False,
+TW10,tone,word,W20|W31,ìyá|ìyà,2,True,
+TW11,tone,word,W11|W28,ìlú|ìlù,2,True,
+TW12,tone,word,W04|W34,àgbá|àgbà,2,False,
+TW13,tone,word,W27|W32,ẹ̀kọ́|ẹ̀kọ,2,False,
+TW14,tone,word,W01|W47|W49,apá|àpá|àpà,3,False,
+TW15,tone,word,W13|W26|W44,ẹrù|ẹ̀rù|eru,3,False,
+TW16,tone,word,W07|W24,owó|òwò,2,True,
+TW17,tone,word,W02|W40,ọkàn|ọ̀kan,2,False,
+TW18,tone,word,W16|W35,awọ|àwọ̀,2,False,
+TW19,tone,word,W08|W18|W38,irú|ìrú|ìrù,3,False,
+SG01,segmental,word,W19|W21,kọ̀|sọ̀,2,,consonant
+SG02,segmental,word,W42|W33,kọ|sọ,2,,consonant
+SG03,segmental,word,W23|W46,kọ́|sọ́,2,,consonant
+SG04,segmental,word,W11|W18,ìlú|ìrú,2,,consonant
+SG05,segmental,word,W28|W38,ìlù|ìrù,2,,consonant
+SG06,segmental,word,W14|W20,ìgbá|ìyá,2,,consonant
+SG07,segmental,word,W10|W31,ìgbà|ìyà,2,,consonant
+SG08,segmental,word,W04|W47,àgbá|àpá,2,,consonant
+SG09,segmental,word,W34|W49,àgbà|àpà,2,,consonant
+SG10,segmental,word,W15|W36,ọ̀wọ̀|ọ̀rọ̀,2,,consonant
+SG11,segmental,word,W03|W05,ọwọ́|ọkọ́,2,,consonant
+SG12,segmental,word,W09|W29|W45,ọwọ̀|ọkọ̀|ọrọ̀,3,,consonant
+SG13,segmental,word,W03|W07,ọwọ́|owó,2,,vowel
+SG14,segmental,word,W15|W24,ọ̀wọ̀|òwò,2,,vowel

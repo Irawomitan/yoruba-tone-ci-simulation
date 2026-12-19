@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+fig1_channels.pdf
+fig2_cue.pdf
+scores_*.csv

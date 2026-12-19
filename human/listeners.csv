@@ -1,0 +1,15 @@
+listener,included,exclusion_reason,age_band,gender,yoruba_first_language,reported_hearing_difficulty,test_version,headphones,headphone_check,headphone_check_attempts,word_list,sentence_group,session_minutes
+L01,True,,21-23,Male,Yes,No,in-person pilot,none,none (in-person),0,B,1,56
+L02,True,,21-23,Female,Yes,No,remote,Bluetooth earphones or headphones,microphone check,5,B,3,72
+L03,True,,21-23,Male,Yes,No,remote,Bluetooth earphones or headphones,microphone check,5,B,1,2974
+L04,True,,24-26,Female,Yes,No,remote,Bluetooth earphones or headphones,microphone check,1,B,3,228
+L05,True,,24-26,Female,Yes,No,remote,Bluetooth earphones or headphones,microphone check,1,A,2,1444
+L06,False,reported hearing difficulty,18-20,Male,Yes,Yes,remote,Bluetooth earphones or headphones,microphone check,1,B,1,894
+L07,True,,21-23,Female,Yes,No,remote,Bluetooth earphones or headphones,microphone check,2,B,3,1645
+L08,True,,21-23,Female,Yes,No,remote,Wired earphones or headphones,microphone check,5,A,4,1141
+L09,True,,27-29,Male,Yes,No,remote,Wired earphones or headphones,microphone check,1,A,2,55
+L10,True,,24-26,Female,Yes,No,remote,Bluetooth earphones or headphones,left-right beep,9,A,4,744
+L11,True,,27-29,Male,Yes,No,remote,Wired earphones or headphones,left-right beep,1,B,5,38
+L12,True,,21-23,Female,Yes,No,remote,Bluetooth earphones or headphones,left-right beep,3,A,2,46
+L13,True,,21-23,Male,Yes,No,remote,Bluetooth earphones or headphones,left-right beep,4,A,2,47
+L14,True,,18-20,Female,Yes,No,remote,Wired earphones or headphones,left-right beep,3,A,0,41

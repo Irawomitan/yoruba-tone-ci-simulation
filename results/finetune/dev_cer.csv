@@ -1,0 +1,13 @@
+model,dev_audio,cer_with_tones,cer_tones_removed,n
+mms_released,clean,0.1279,0.0775,150
+mms_released,vocoded,0.4678,0.4068,150
+mms_released,vocoded_cue,0.3972,0.3604,150
+mms_ft_clean,clean,0.0887,0.0615,150
+mms_ft_clean,vocoded,0.378,0.3159,150
+mms_ft_clean,vocoded_cue,0.3311,0.3114,150
+mms_ft_vocoded,clean,0.0987,0.0658,150
+mms_ft_vocoded,vocoded,0.2597,0.1977,150
+mms_ft_vocoded,vocoded_cue,0.2702,0.2417,150
+mms_ft_vocoded_cue,clean,0.0975,0.0668,150
+mms_ft_vocoded_cue,vocoded,0.2892,0.2115,150
+mms_ft_vocoded_cue,vocoded_cue,0.2127,0.1842,150

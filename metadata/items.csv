@@ -1,0 +1,73 @@
+item_id,type,text,gloss,tones,tone_set_id
+W01,word,apá,arm,MH,TW14
+W02,word,ọkàn,heart,ML,TW17
+W03,word,ọwọ́,hand,MH,TW07
+W04,word,àgbá,barrel,LH,TW12
+W05,word,ọkọ́,hoe,MH,TW05
+W06,word,ọrùn,neck,ML,TW09
+W07,word,owó,money,MH,TW16
+W08,word,irú,"kind, type",MH,TW19
+W09,word,ọwọ̀,broom,ML,TW07
+W10,word,ìgbà,time,LL,TW06
+W11,word,ìlú,town,LH,TW11
+W12,word,bà,perch,L,TW04
+W13,word,ẹrù,load,ML,TW15
+W14,word,ìgbá,garden egg,LH,TW06
+W15,word,ọ̀wọ̀,respect,LL,TW07
+W16,word,awọ,skin,MM,TW18
+W17,word,a wá,we came,MH,TW01
+W18,word,ìrú,locust bean,LH,TW19
+W19,word,kọ̀,refuse,L,TW02
+W20,word,ìyá,mother,LH,TW10
+W21,word,sọ̀,descend,L,TW03
+W22,word,ba,crouch,M,TW04
+W23,word,kọ́,"learn, build",H,TW02
+W24,word,òwò,trade,LL,TW16
+W25,word,a wà,we exist,ML,TW01
+W26,word,ẹ̀rù,fear,LL,TW15
+W27,word,ẹ̀kọ́,lesson,LH,TW13
+W28,word,ìlù,drum,LL,TW11
+W29,word,ọkọ̀,vehicle,ML,TW05
+W30,word,igbá,calabash,MH,TW06
+W31,word,ìyà,suffering,LL,TW10
+W32,word,ẹ̀kọ,pap,LM,TW13
+W33,word,sọ,say,M,TW03
+W34,word,àgbà,elder,LL,TW12
+W35,word,àwọ̀,colour,LL,TW18
+W36,word,ọ̀rọ̀,word,LL,TW08
+W37,word,igba,200,MM,TW06
+W38,word,ìrù,tail,LL,TW19
+W39,word,ọ̀run,heaven,LM,TW09
+W40,word,ọ̀kan,one,LM,TW17
+W41,word,ọkọ,husband,MM,TW05
+W42,word,kọ,"write, sing",M,TW02
+W43,word,àwa,us,LM,TW01
+W44,word,eru,servant,CHECK,TW15
+W45,word,ọrọ̀,wealth,ML,TW08
+W46,word,sọ́,watch over,H,TW03
+W47,word,àpá,scar,LH,TW14
+W48,word,bá,meet,H,TW04
+W49,word,àpà,spendthrift,LL,TW14
+S01,sentence,Ọrọ̀ rẹ̀ pọ̀.,His wealth is great.,,TS03
+S02,sentence,Mo rí ọwọ̀ rẹ̀.,I saw his broom.,,TS09
+S03,sentence,Àwọ̀ rẹ̀ dára.,Its colour is nice.,,TS11
+S04,sentence,Mo rí ọkọ náà.,I saw the husband.,,TS08
+S05,sentence,Ẹ̀kọ́ náà dára.,The lesson is good.,,TS04
+S06,sentence,Mo rí ọkọ́ náà.,I saw the hoe.,,TS08
+S07,sentence,Awọ rẹ̀ dára.,His skin is nice.,,TS11
+S08,sentence,Apá rẹ̀ tóbi.,His arm is big.,,TS10
+S09,sentence,Ẹ̀kọ náà dára.,The pap is good.,,TS04
+S10,sentence,Àpá rẹ̀ tóbi.,His scar is big.,,TS10
+S11,sentence,Mo ra ìgbá kan.,I bought a garden egg.,,TS07
+S12,sentence,Mo rí ọkọ̀ náà.,I saw the vehicle.,,TS08
+S13,sentence,Owó rẹ̀ pọ̀.,His money is plenty.,,TS05
+S14,sentence,Ọkọ rẹ̀ ti dé.,Her husband has arrived.,,TS01
+S15,sentence,Òwò rẹ̀ pọ̀.,His trade is plenty.,,TS05
+S16,sentence,Mo rí àgbá náà.,I saw the barrel.,,TS06
+S17,sentence,Ìlù náà dára.,The drum is good.,,TS02
+S18,sentence,Mo rí ọwọ́ rẹ̀.,I saw his hand.,,TS09
+S19,sentence,Ìlú náà dára.,The town is good.,,TS02
+S20,sentence,Ọkọ̀ rẹ̀ ti dé.,His vehicle has arrived.,,TS01
+S21,sentence,Mo ra igbá kan.,I bought a calabash.,,TS07
+S22,sentence,Ọ̀rọ̀ rẹ̀ pọ̀.,His words are many.,,TS03
+S23,sentence,Mo rí àgbà náà.,I saw the elder.,,TS06
