@@ -162,8 +162,7 @@ on it.
 ## Consent, licence and citation
 
 Speakers agreed to public release of their recordings. Listeners were adults (18 or older) who
-signed an informed consent form, and their responses are released anonymised. The study was not
-reviewed by an institutional ethics committee.
+signed an informed consent form, and their responses are released anonymised.
 
 Data (audio, metadata, responses, scores): **CC BY 4.0** (`LICENSE`).
 Code (`code/`): **MIT** (`code/LICENSE`).
